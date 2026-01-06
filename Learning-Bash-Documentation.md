@@ -173,9 +173,30 @@ The 3 benefits of arithmetic expansions is that it allows:
 * Concise and readable syntax  using the $ and (()) notations. 
 
 
+We gave the length and width values to perform the calculations. 
+
+
+## Arithmetic Expansion with Parameters 
+This allows us to take input from the user from the command line argument and perform calculations based on those values. 
+
+This gives us that flexibility and interactivity to our scripts. 
 
 
 
+<img width="433" height="337" alt="image" src="https://github.com/user-attachments/assets/86ca6a7f-13bf-4953-b297-870f93dac78c" />
+
+
+
+
+
+<img width="511" height="170" alt="image" src="https://github.com/user-attachments/assets/99613a2d-ee8a-4409-aa86-1f7d1f87920b" />
+
+
+
+
+
+
+It enables us to create dynamic scripts that can accept user input and perform calculations based on those inputs. 
 
 
 
