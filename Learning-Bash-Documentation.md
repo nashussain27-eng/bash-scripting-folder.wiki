@@ -108,6 +108,73 @@ Variable interpretation allows you to use variables in strings to create dynamic
 
 
 
+## Parameters 
+
+Passing parameters to bash scripts 
+
+Allowing input in the command line makes your scripts more versatile and interactive. 
+
+These scripts allow you to customise your script and change the behaviour. 
+
+
+
+<img width="287" height="208" alt="image" src="https://github.com/user-attachments/assets/96b97bd3-268c-4cfc-bb18-224f1f62528c" />
+
+
+
+<img width="479" height="257" alt="image" src="https://github.com/user-attachments/assets/ec9e2445-96f3-4482-9e25-893f07489dff" />
+
+
+
+<img width="304" height="247" alt="image" src="https://github.com/user-attachments/assets/7f98fb02-f952-4742-a2a8-6f87e5066f7e" />
+
+
+
+<img width="460" height="119" alt="image" src="https://github.com/user-attachments/assets/00fee6d5-e8ef-49d0-89ef-d1dbed345488" />
+
+
+
+The echo command in that line will output all the parameters passed to the script. 
+
+Parameters are provided after the script name when executing a script. 
+
+Inside the script, paramaters can be access using $1, $2, $3 and so on based on thier position. 
+
+The special variable "$@" can access all the paramaters passed the script. 
+
+By allowing inputs through the script, you can make inputs interactive and versatile. 
+
+
+
+## Arithmetic Expansion 
+Arithmetic expansion allows us to perform calculations using the values of variables of values and parameters. This provides a convenient way to perform dynamic calculations into our scripts. 
+
+
+
+<img width="550" height="298" alt="image" src="https://github.com/user-attachments/assets/e769be7f-5158-429f-8ddb-bce30e74682b" />
+
+
+
+<img width="397" height="77" alt="image" src="https://github.com/user-attachments/assets/be3b6191-32db-4cea-a6ff-6ba613185260" />
+
+
+
+<img width="407" height="298" alt="image" src="https://github.com/user-attachments/assets/011cc5f0-978f-409e-8cc3-49c2106e2c5f" />
+
+
+
+<img width="385" height="71" alt="image" src="https://github.com/user-attachments/assets/4d7114ec-791d-4670-bb1d-e7f39c771ae8" />
+
+
+
+The 3 benefits of arithmetic expansions is that it allows: 
+* Mathmatical calculations and expression evaluation within bash script
+* It allows the incorporation of variables and parameters into the calculation making scripts more dynamic and flexible.
+* Concise and readable syntax  using the $ and (()) notations. 
+
+
+
+
 
 
 
