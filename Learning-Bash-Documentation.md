@@ -81,6 +81,36 @@ It makes it easier to understand your code.
 
 
 
+## Variables
+Variables are an essential component of Bash Scripting 
+
+Store and manipulate data. In bash, they are like containers that holds data, string and numbers. 
+
+They provide a way to store value to access and modify throughout the script. 
+
+Vairable interpretation. 
+
+Names are inserted into the string. Variables are created using the assignment operator =
+
+To access the value of a variable, we prepend the name of the variable with a $ sign. 
+
+Variables can hold different types of data such as strings, numbers and arrays. 
+
+Variable interpretation allows you to use variables in strings to create dynamic output. 
+
+
+
+<img width="388" height="361" alt="image" src="https://github.com/user-attachments/assets/67a1a31a-32de-4270-b9ec-06a5173a4f12" />
+
+
+
+<img width="338" height="135" alt="image" src="https://github.com/user-attachments/assets/98b85e4f-6f12-47c9-8f7d-d8105aa70afe" />
+
+
+
+
+
+
 
 
 
