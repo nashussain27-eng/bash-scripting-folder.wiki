@@ -202,3 +202,33 @@ It enables us to create dynamic scripts that can accept user input and perform c
 
 
 
+## else and elif 
+The structure of else and if being combined to together. Else can be used to return output that is false. Here is the strucutre of if and else being used together. 
+
+1.if condition
+2.then
+3.    # Code block if condition is true
+4.else
+5.    # Code block if condition is false
+6.fi
+
+
+
+<img width="523" height="974" alt="image" src="https://github.com/user-attachments/assets/354dd1dd-bf45-4f4f-a756-b7a1e0d855fd" />
+
+
+
+
+
+<img width="491" height="1017" alt="image" src="https://github.com/user-attachments/assets/2a393bad-7a7d-4ac0-9e25-ac798a9ae952" />
+
+
+
+
+The else close can be very useful when combined with complex conditions or multiple "if" statements. elif close can be used for multiple if statements. 
+
+
+
+
+
+
