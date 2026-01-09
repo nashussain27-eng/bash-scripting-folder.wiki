@@ -228,7 +228,45 @@ The structure of else and if being combined to together. Else can be used to ret
 The else close can be very useful when combined with complex conditions or multiple "if" statements. elif close can be used for multiple if statements. 
 
 
+Elif allows you to add another condition if the first condition if false. 
 
 
+<img width="606" height="976" alt="image" src="https://github.com/user-attachments/assets/b9e1ea02-31ff-4184-95bf-bff5076bee56" />
+
+
+
+
+The else close provides an alternative code block to be executed when the "if" condition is false. 
+When the if condition is false, we can put in the elif condition otherwise we resort to the else close which executes the command. 
+
+So therefore the else close is used in conjection with the if statement and can be combined with the elif keyword for more complex conditions. 
+
+It adds flexibility and versatility to our bash scripts which allows us to handle alternative paths based on condtion evaluation. 
+
+
+
+## Nested If Statements 
+
+Allows us to create more complex decision-making strucutres by embedding if statements within other if statements. 
+
+
+
+<img width="719" height="967" alt="image" src="https://github.com/user-attachments/assets/7ba07269-97c8-47b3-953b-e6175e2f29f6" />
+
+
+
+
+<img width="789" height="1039" alt="image" src="https://github.com/user-attachments/assets/a8064d45-be1a-425e-ab25-1e35ae7fad5f" />
+
+
+
+
+<img width="705" height="1045" alt="image" src="https://github.com/user-attachments/assets/c9f60ae7-b647-46f0-b9c5-85ec97b6bcea" />
+
+
+
+Nested if statements offer benefits. It allows the evaluation of multiple conditions and executable code blocks based on there results. 
+
+They provide a way to handle complex decision making scenarios and enhance the flexibility and versatility of bash scripts making it easier to adapt to different situations. 
 
 
