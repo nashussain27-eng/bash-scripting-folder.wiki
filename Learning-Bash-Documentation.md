@@ -333,3 +333,89 @@ It is designed to repeat the block of code as long as the specific condition rem
 
 
 
+
+## for loops
+for lops allow you to iterate a sequence of values and perform repetitive tasks. 
+
+Powerful tool for automating operations and processing data. Enable you to execute a block of code for specified number of iterations. 
+
+Structure of using the for loop:
+* for variable in sequence 
+* do
+      #Code block to be executed
+* done
+
+* (()) used for arithmetic calculations
+++ is the expressin used for adding 1. 
+
+
+
+<img width="501" height="971" alt="image" src="https://github.com/user-attachments/assets/cff52143-9636-407e-9c98-e59a3987a4d2" />
+
+
+
+
+As the loop progresses, it prints the numbers 1 to 5 sequentially as specified by the loop condition i++. 
+
+
+
+
+
+<img width="551" height="1042" alt="image" src="https://github.com/user-attachments/assets/8656678d-1327-43e4-9e59-e0e3e182189f" />
+
+
+
+
+<img width="590" height="1021" alt="image" src="https://github.com/user-attachments/assets/4e2753a3-5a16-4490-be65-b34a0f8d67c3" />
+
+
+
+
+for loops are used to iterate over a sequence of values. The variable in the loop takes on each value in the sequence and the code block between the do and done keywords. It is executed for each iteration. 
+
+For loops can be used for arrays, list of values or ranges to automate repetitive tasks and process data systematically. 
+
+
+
+## break and continue
+break and continue provide addtional control within for and while loops. 
+
+This allows you to interrupt or skip iterations based on specific conditions. They give you the flexibility to interrupt a loop. 
+
+
+
+<img width="568" height="1040" alt="image" src="https://github.com/user-attachments/assets/2cafaeef-d55b-40e3-ae99-2bc9e9cb7184" />
+
+
+
+The continue statement allows you to skip the rest of the current iteration and move onto the next iteration of the loop. So in the code if I sway "break" with "continue" it will skip the value "3". 
+
+
+
+
+<img width="542" height="948" alt="image" src="https://github.com/user-attachments/assets/c6aa77be-4683-4dbb-b424-5787071fc93a" />
+
+
+
+
+The break and continue statements can also be used with while loops. The behaviour remains the same. 
+
+
+
+
+<img width="748" height="1040" alt="image" src="https://github.com/user-attachments/assets/aaea6e3e-063e-469b-9be6-ccb08fa68037" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
