@@ -270,3 +270,66 @@ Nested if statements offer benefits. It allows the evaluation of multiple condit
 They provide a way to handle complex decision making scenarios and enhance the flexibility and versatility of bash scripts making it easier to adapt to different situations. 
 
 
+
+
+## while Loops
+While loops allow you to repeatedly execute a block of code as long as certain condition remains true. They provide a powerful tool to automating tasks and integrating over data.
+
+They enable you to execute a block of code untill a statement becomes false. 
+
+This is the structure of a while loop: 
+1. while condition 
+2.do
+3.      #Code to be executed
+4.done 
+5.
+6.
+ 
+The loop will continue untill the condition becomes false. Once the condition becomes false, it exits the loop and the while loop finishes. 
+
+
+
+<img width="577" height="1042" alt="image" src="https://github.com/user-attachments/assets/ef194c54-e55b-471f-93df-148546f9263b" />
+
+
+
+
+while loops can also be used to process data in arrays of files allowing you to automaate tasks that involve iterative operations. 
+
+
+
+<img width="861" height="254" alt="image" src="https://github.com/user-attachments/assets/589fcc45-0538-441e-af83-d47a25937a34" />
+
+
+
+
+
+
+
+
+<img width="626" height="1045" alt="image" src="https://github.com/user-attachments/assets/ce777b0f-9587-4fe3-81cd-7ba2682946d8" />
+
+
+
+In the script above: 
+The Array named "fruits" is defined containing three strings: "Apple", "Banana" "Orange". 
+The Counter: An index variable is set to 0 to act as a starting point for the loop. 
+The condition: The while loop checks if the index is less than (-lt) the total number of items in the array. (${#fruits[@]}. 
+The Action: Inside the loop, it prints the fruit at the current index and then increments the index by one through ((index++)) so it can move to the next item in the next cycle. 
+"do" - Command within this clock will be executed repeatedly as long as the loop condition is true. 
+
+${#fruits[@]}:
+* ${fruits}: This refers to the first item in the array. 
+* [@]:This symbol tells Bash to look at all elements in the array rather than just one. 
+* #:When placed at the beginning of the variable name inside the curly braces, it changes the output from the "content" of the variable to the "count" or length of the variable. 
+
+
+Purpose of while loops: 
+It is designed to repeat the block of code as long as the specific condition remains true. They are commonly used for:
+* Iterating through data: moving through a list or array untill every item has been processed
+* Reading files: Processing a document line by line until the end of file is reached.
+* Waiting for input: Keeping a program running until a user types a specific "quit" command. 
+* Indefinite Tasks: Running a background process or server that should only stop if an error occurs or a manual stop signal is sent. 
+
+
+
