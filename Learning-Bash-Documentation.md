@@ -412,6 +412,97 @@ The break and continue statements can also be used with while loops. The behavio
 
 
 
+<img width="573" height="1046" alt="image" src="https://github.com/user-attachments/assets/d17a75dd-af3a-4195-9a21-37198e6fc8b7" />
+
+
+
+
+
+
+The break statement exits the innermost loop it is placed in. The continue statement skips the rest of the current iteration for the loop and moves onto the next iteration. Both break and continue statements can be used with for and while loops to fine-tune the behavior of loops.
+
+
+
+## Basics of functions
+Functions allow us to turn our code into modules, improve script organization, enhance re-suability.
+
+
+Functions are like mini programs within our bash scripts. They encapsulate a set of instructions that can called or executed whenever needed. 
+
+
+The structure of a function in bash:
+* function_name() {
+*    # code block to be executed
+* 
+* }
+
+
+
+
+<img width="566" height="1048" alt="image" src="https://github.com/user-attachments/assets/cbdaa7bc-1f2a-45de-9513-6d39aafe0075" />
+
+
+
+
+
+
+Functions can also accept parameters which allows us to pass data to them and make them more flexible and reusable 
+
+
+
+
+<img width="699" height="1045" alt="image" src="https://github.com/user-attachments/assets/c812c31e-7885-4a64-9542-56e1b8db5b39" />
+
+
+
+
+
+
+
+<img width="591" height="1046" alt="image" src="https://github.com/user-attachments/assets/96de824c-0130-47d4-b505-eddab007d071" />
+
+
+
+
+
+
+Functions are defined using the function name followed by parantheses() and then curly braces{}. Then you encapsulate the code within the curly braces. 
+
+Functions can be called using the function name and we can accept parameters to make them more flexible and reusable. 
+
+
+
+
+## Parameters 
+Paramters allow us to pass data to functions making them more versatile and adaptable. Function parameters provide a way to pass data to enable them to perform specific tasks based on different inputs.There are 2 types of parameters: 
+* Positional parameters
+* Special parameters
+
+Bash Provides a set of parameters that can be accessed within functions. 
+
+* $# holds the count of arguments. 
+
+
+
+
+<img width="521" height="1024" alt="image" src="https://github.com/user-attachments/assets/cbed1d3a-4f1f-439b-abfa-4d074c1509f1" />
+
+
+
+
+Positional arguments allow us to pass data to functions and access them using numbered variables like $1 and $2. 
+Special parameters provide additional information about the script and the arguments past through it such as $# for number of arguments and $0 for the name of the script. $@ for all arguments. These are know as special parameters. 
+
+
+
+
+
+
+
+
+
+
+
 
 
 
