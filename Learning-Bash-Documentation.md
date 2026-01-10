@@ -498,10 +498,45 @@ Special parameters provide additional information about the script and the argum
 
 
 
+## Incorporating user input within our fucntions. 
+User input allows our scripts to interact with users to make them more dynamic and responsive. 
+
+By accepting user input, we can create powerful and interactive scripts. 
 
 
 
 
+
+<img width="519" height="1037" alt="image" src="https://github.com/user-attachments/assets/e3fa5b85-4984-4f16-b57e-009fa6e98a50" />
+
+
+
+
+
+
+
+
+<img width="508" height="1045" alt="image" src="https://github.com/user-attachments/assets/1b430ea8-17f6-417a-988c-6f16af60dbac" />
+
+
+
+
+
+
+
+
+<img width="482" height="1045" alt="image" src="https://github.com/user-attachments/assets/63dc3fa0-3b50-4a93-a19e-e615b1df162d" />
+
+
+
+
+
+
+The "read" command is useful for interactive promopts. Allowing users to enter information within the script. 
+
+Command line arguments provide a direct way to pass user input when calling functions. By combining both methods, we can create functions that offer flexibility in how the user input is accepted. 
+
+We explored how user input is accepted within fucntions of bash scripting. By leveraging user input, we create interactive versatile scripts that cater to specific user needs. 
 
 
 
