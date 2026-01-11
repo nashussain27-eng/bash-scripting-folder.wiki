@@ -541,7 +541,64 @@ We explored how user input is accepted within fucntions of bash scripting. By le
 
 
 
+## Handling Bad Data
+Handling bad data within functions. This refers to invalid or unexpected inputs that may cause errors or undesired behaviour within our scripts. 
 
+By implementing data handling techniques, we can ensure our functions handle bad data and provide informative feedback to the user. 
+
+First understand how to validate user input within functions. One way to achieve this is by using conditional statements to check the validity of the input. 
+
+
+
+
+
+## Piping |
+Piping allows us to pass the input of one command to another command. It's a powerful feature in bash that allows us to connect commands and pass the output of one command as input to another. 
+
+
+
+Structure of the Piping command: 
+* get_file_count () {
+*       local directory="$1"
+*       local file_count
+
+
+*      file_count=$(ls "$directory | wc -l)
+
+* echo "Number of file in $directory: $file"
+
+* }
+
+* get_file_count "./"
+
+
+
+
+
+
+
+<img width="605" height="1017" alt="image" src="https://github.com/user-attachments/assets/a6324930-53b1-4eb0-86f0-1cd278a42b5a" />
+
+
+
+
+
+
+
+
+
+
+
+<img width="719" height="1025" alt="image" src="https://github.com/user-attachments/assets/f52bfa0d-730a-4ce0-97e4-c9defe2ec4b1" />
+
+
+
+
+
+
+
+
+Piping allows us to pass the output of 1 command as an input for another command using the pipe symbol. Piping within functions enable us to form advanced data operations and store the results in variables. We can combine piping with other functions to create more complex data manipulation pipelines.  
 
 
 
