@@ -602,3 +602,96 @@ Piping allows us to pass the output of 1 command as an input for another command
 
 
 
+
+## Introduction to Error Handling
+
+One of the key aspects of writing robust and reliable scripts is error handling. 
+
+Errorhandling is about forseeing where things can go wrong and taking appropriate measures to handle those situations rather than letting the scripts crash or continue in an arroial state. 
+
+Effective error handling can save a lot of scripts making them more reliable and trustworthy. 
+
+
+
+
+
+
+
+<img width="851" height="970" alt="image" src="https://github.com/user-attachments/assets/faa50de4-ab84-4e3f-9308-7e5ad75ddaa3" />
+
+
+
+
+
+
+
+An unhandled error can cause the entire scipt to stop or crash leading to significant problems. Error handling comes in when perform critical tasks. 
+
+
+
+
+
+<img width="706" height="1047" alt="image" src="https://github.com/user-attachments/assets/ef386715-a8ba-4ff5-9919-78d13dcd1e71" />
+
+
+
+
+
+
+
+## if Statements Recap for Error Handling 
+
+
+
+
+<img width="576" height="1046" alt="image" src="https://github.com/user-attachments/assets/ab4c8d7d-e15d-4f62-8ac6-bcf29b40ac82" />
+
+
+
+
+
+The script correctly identifies whether our file exists or not usinf the if statements. You could check any conditions and handle situations accordingly. 
+
+
+
+
+
+## Exit codes 
+Whenever a command or script ends, it returns an exit code to the system which is a numerical value that represents whether the command or script has completed successfully or not. 
+
+An exit code of 0 indicates success. 
+An exit of 1 or any other value rather than 0 indicates an error. 
+
+
+For example when you run the ls command which lists directory contents will have an exit code of 0.  
+
+if you run "echo $?", it will show the exit codes from the last command. 
+
+
+
+
+<img width="892" height="1023" alt="image" src="https://github.com/user-attachments/assets/834bae9e-5856-4be6-a202-7e324a99dcf7" />
+
+
+
+
+
+
+
+<img width="868" height="1026" alt="image" src="https://github.com/user-attachments/assets/9e493e4c-cdfc-4a5c-9393-b01af02592af" />
+
+
+
+
+
+
+
+
+The script quickly identifies whether git is installed on our system and provides an appropriate exit code. Understanding and using exit codes is a critical part of handling error codes correctly. 
+
+
+
+
+
+
+
