@@ -692,6 +692,99 @@ The script quickly identifies whether git is installed on our system and provide
 
 
 
+## 24: Exit codes
+
+
+
+
+<img width="971" height="1026" alt="image" src="https://github.com/user-attachments/assets/01dd13f4-38e7-4ed8-9310-9a5b8325cce5" />
+
+
+
+
+## 25. Set -e
+
+
+
+
+<img width="673" height="1015" alt="image" src="https://github.com/user-attachments/assets/2da5b853-2465-4a2a-8472-515435bc6ae2" />
+
+
+
+
+
+
+## 26. Set -u
+
+
+
+
+<img width="708" height="1042" alt="image" src="https://github.com/user-attachments/assets/4d682d92-42d1-444e-9c4a-50d6e405bbaf" />
+
+
+
+
+
+
+
+
+
+<img width="662" height="1044" alt="image" src="https://github.com/user-attachments/assets/beb5f1f1-4644-40c5-9c22-efa350fd7258" />
+
+
+
+
+
+
+
+
+
+
+<img width="643" height="1038" alt="image" src="https://github.com/user-attachments/assets/fe73b668-e447-45b1-bf43-edca8955960f" />
+
+
+
+
+
+
+
+
+
+
+
+## 27. Set -x
+
+
+
+
+
+
+<img width="561" height="1014" alt="image" src="https://github.com/user-attachments/assets/c946be3f-6cdf-4c4b-8215-f7627049046b" />
+
+
+
+
+
+
+
+
+
+
+<img width="569" height="1015" alt="image" src="https://github.com/user-attachments/assets/97a19764-4d0a-496c-9e49-04b125fbc163" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
