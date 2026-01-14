@@ -778,6 +778,90 @@ The script quickly identifies whether git is installed on our system and provide
 
 
 
+## 28 set -eux
+
+
+
+
+
+<img width="691" height="1017" alt="image" src="https://github.com/user-attachments/assets/9d99eef5-81d1-4142-ad1a-b5d433417eba" />
+
+
+
+
+
+
+
+
+
+<img width="628" height="1040" alt="image" src="https://github.com/user-attachments/assets/4c74aa99-b489-442e-aebe-5b891ae97f29" />
+
+
+
+
+
+
+
+
+## 29 More Set Commands 
+
+
+
+set -o nounset
+
+
+
+<img width="648" height="1043" alt="image" src="https://github.com/user-attachments/assets/6f3a973d-d6b7-413c-baae-c220ec886ca2" />
+
+
+
+
+
+
+
+
+set -o errexit
+
+
+
+
+
+<img width="705" height="1043" alt="image" src="https://github.com/user-attachments/assets/e1554167-2d95-488d-a30d-c563aa6609d0" />
+
+
+
+
+
+
+
+
+
+
+<img width="753" height="1037" alt="image" src="https://github.com/user-attachments/assets/7f13fda6-56de-4a62-9683-17d337c91372" />
+
+
+
+
+
+
+
+
+
+
+
+<img width="662" height="1037" alt="image" src="https://github.com/user-attachments/assets/5c73f9d4-444b-4f2a-9175-921cdba68b15" />
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
