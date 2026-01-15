@@ -887,9 +887,53 @@ set -o errexit
 
 
 
+## 31. Reading Environment Variables
+
+
+
+<img width="785" height="1045" alt="image" src="https://github.com/user-attachments/assets/1424e2fc-e063-4ee3-bdb2-6210050cc079" />
 
 
  
+
+
+
+
+
+
+<img width="750" height="1037" alt="image" src="https://github.com/user-attachments/assets/615911fa-8fc5-4a72-976e-9d43dbf77d45" />
+
+
+
+
+
+
+
+
+
+
+
+<img width="697" height="1044" alt="image" src="https://github.com/user-attachments/assets/78700aa6-a9cd-4cf4-8803-90e1543ae09a" />
+
+
+
+
+
+
+
+
+
+
+
+<img width="632" height="1045" alt="image" src="https://github.com/user-attachments/assets/83751487-77fa-4cc1-9601-576df98f8962" />
+
+
+
+
+
+
+
+
 
 
 
