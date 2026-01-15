@@ -860,7 +860,36 @@ set -o errexit
 
 
 
+## 30. Changing PATH Permanently 
 
+
+
+
+<img width="813" height="585" alt="image" src="https://github.com/user-attachments/assets/35de618e-2867-4827-bb27-f7754e955e9d" />
+
+
+
+
+
+
+
+
+
+
+<img width="755" height="295" alt="image" src="https://github.com/user-attachments/assets/7daa6355-2a4f-4681-8593-75c9c9036f31" />
+
+
+
+
+
+
+
+
+
+
+
+
+ 
 
 
 
