@@ -985,6 +985,69 @@ set -o errexit
 
 
 
+## 33. File operators 
+
+
+
+<img width="908" height="1032" alt="image" src="https://github.com/user-attachments/assets/7b1c0501-2fde-4435-8be4-51542c273422" />
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="797" height="1046" alt="image" src="https://github.com/user-attachments/assets/97a2a14f-d016-467f-b9ab-4468638da4f8" />
+
+
+
+
+
+
+
+
+
+
+
+## 34. Writing Files 
+
+
+
+
+
+<img width="968" height="1039" alt="image" src="https://github.com/user-attachments/assets/11f152b4-6556-4885-a338-7cb6eee5f46d" />
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="943" height="1046" alt="image" src="https://github.com/user-attachments/assets/480f529f-1e20-4d67-9989-cbbbbe93ea6f" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
