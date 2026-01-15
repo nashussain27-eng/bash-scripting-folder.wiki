@@ -933,6 +933,61 @@ set -o errexit
 
 
 
+## 32. Standard Environment Variables 
+
+
+
+<img width="790" height="1041" alt="image" src="https://github.com/user-attachments/assets/b8484731-2558-4253-aa23-9edd5a23a5ff" />
+
+
+
+
+
+
+
+
+
+
+<img width="746" height="1047" alt="image" src="https://github.com/user-attachments/assets/f124234c-2f99-4e7d-a813-0da163dcc912" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="719" height="1041" alt="image" src="https://github.com/user-attachments/assets/68e070d2-dd55-4605-862b-275f77630c67" />
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="1897" height="999" alt="image" src="https://github.com/user-attachments/assets/d20c7e0e-3d31-427a-8236-d407872b0163" />
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
