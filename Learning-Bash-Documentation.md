@@ -1043,6 +1043,68 @@ set -o errexit
 
 
 
+35. File checksums
+
+
+
+
+
+
+<img width="879" height="1048" alt="image" src="https://github.com/user-attachments/assets/89588020-bc0f-475f-ae86-6ee640af05cf" />
+
+
+
+
+
+
+
+
+
+
+
+<img width="1031" height="1046" alt="image" src="https://github.com/user-attachments/assets/db4665fe-eabf-45b2-9983-6e0213ca47fa" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<img width="849" height="1039" alt="image" src="https://github.com/user-attachments/assets/033c4b90-6986-4f8f-9de8-f16fcd888d87" />
+
+
+
+
+
+
+
+
+
+
+<img width="893" height="1047" alt="image" src="https://github.com/user-attachments/assets/b7eef48f-f685-49b3-a70b-9463b3f5ea05" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
